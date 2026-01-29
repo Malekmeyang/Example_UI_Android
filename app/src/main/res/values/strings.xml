@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">Feedback App (assigment 1)</string>
+        <string name="hint_first_name">First Name</string>
+        <string name="hint_last_name">Last Name</string>
+        <string name="hint_phone">Phone Number</string>
+        <string name="hint_comment">Your Comments</string>
+        <string name="btn_send">Send</string>
+        <string name="btn_reset">Reset</string>
+        <string name="enter_name">enter_name\n</string>
+        <string name="enter_phone_number">enter_pho_number\n</string>
+        <string name="clear">clear</string>
+        <string name="submit">submit</string>
+</resources>
